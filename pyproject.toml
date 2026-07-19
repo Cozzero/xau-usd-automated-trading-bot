@@ -1,0 +1,9 @@
+[project]
+name = "xauusd-intelligent-bot"
+version = "0.1.0"
+description = "Analysis-first XAU/USD trading research system"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
